@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    'skincare_api' => [
+        'base_url' => env('SKINCARE_API_BASE_URL', 'https://skincare-api.example.test/api'),
+        'token' => env('SKINCARE_API_TOKEN'),
+        'timeout' => (int) env('SKINCARE_API_TIMEOUT', 10),
+    ],
+
 ];
